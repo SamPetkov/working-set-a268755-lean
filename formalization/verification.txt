@@ -1,0 +1,7 @@
+Lean 4.33.1 · open-math-agents 385f48c79da9941970640ee8a9b8c921094c8423
+SHA256 ec33f93a7157ff46b7caebaae337a618c1314dffd26113b1a4170855d587a129  reductions/oeis-a268755.R1.lean
+SHA256 580b781af5527531cbdef49b43f66696ee343f576088da32f04169b87ddb44f4  proofs/oeis-a268755.R1.H1.lean
+SHA256 7dcbd7783645f39aa070719c170847bdb55de9984e6c12ed5fefd369cab75d34  Audit268755.lean
+
+'every_row_has_unbounded_followers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'pair_conjecture_from_descent' depends on axioms: [propext, Classical.choice, Quot.sound]
