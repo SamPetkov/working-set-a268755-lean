@@ -8,6 +8,18 @@ László Kozma's [pair conjecture](https://lefttosolve.com/p/oeis-a268755) asks 
 
 [Left to Solve PR 293045](https://github.com/lefttosolve2/open-math-agents/pull/293045) contains the recurrence proof and the reduction. Both files here match [the submitted revision](https://github.com/lefttosolve2/open-math-agents/commit/aab2c620735b9b25babbf74d2ae5e39bc932b14a). The audit and the [research note](NOTE.md) are companion material. The conjecture remains open in this work.
 
+<!-- mathematical-illustration -->
+## How large a number can come right after zero?
+
+Start with $0$. After a label appears for the first time, write $0$. When a label returns, count the distinct labels from its last appearance through the current one and write that count next. The block $0,2,2,1,3,0$ has six terms but only four labels, so the next term is $4$.
+
+What if zero stays away for much longer? The Lean proofs here show that a block with at most $r$ labels lasts at most $2^{r+1}-2$ terms and that arbitrarily long blocks can avoid any fixed label. Every label returns, so its follower can be arbitrarily large. This sharpens the block estimate in [cooper-him’s earlier argument](NOTE.md#lean-verification-and-prior-work) for unbounded followers. László Kozma’s conjecture asks for more, including whether every positive number can follow zero.
+
+![Copies of six consecutive terms fall into four stacks labelled 0, 2, 1 and 3, producing 4 after the second zero.](docs/intuition/motion.gif)
+
+The animation computes term 12 of A268755 from terms 6 through 11. [Reproduce the animation](docs/intuition/make_motion.py)
+<!-- /mathematical-illustration -->
+
 ## How the proof works
 
 Start at zero. After a label appears for the first time, write zero. After a repeated label, count the distinct labels from its last occurrence through the current one and write that number.
